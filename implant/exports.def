@@ -1,0 +1,4 @@
+LIBRARY implant
+EXPORTS
+    ImplantRun @1
+    ReflectiveEntry @2
