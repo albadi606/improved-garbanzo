@@ -1,14 +1,8 @@
-# --- C2 runtime data: host records, posture logs, keylog/screenshot uploads.
-# Never commit live test captures from a real machine.
 c2/data/
 c2/c2.log
 
-# Python bytecode cache
 __pycache__/
 *.pyc
-
-# Local-only documents (kept out of the public repo)
-BADUSB_Spyware_Plan.md
 
 # Build artifacts — build with implant/build_mingw.sh or implant/build_msvc.bat
 implant/implant.dll
